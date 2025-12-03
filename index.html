@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Homer Cagud  Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="profile-container">
+           
+            <img src="https://scontent.fceb6-3.fna.fbcdn.net/v/t39.30808-6/586545154_122239519118134981_948435041595599676_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeGARO20t6QNgwQEV619ZwRkrzQL6fAPvfKvNAvp8A-98pCpQTyW25902a0jkFkFeNa7bPDmleYipcgVZoR6EojZ&_nc_ohc=ImMFgg9FrLsQ7kNvwHL_9K0&_nc_oc=Adm-SoDfLcvGd28HKKIlkkr3ZHQyJIM7iseUn9ttgSE0ep93GZ6yP4lNfvnO2TEcu4o&_nc_zt=23&_nc_ht=scontent.fceb6-3.fna&_nc_gid=AsuYrNdeszz2Ctnh7MKapQ&oh=00_AflAIRDdRHZ4QPt0D3he1JtaMtsZxqpZ77n0pf7i5sUv8w&oe=6935F7A4" alt="Profile Picture" class="profile-img">
+        </div>
+
+        <h1 class="title">John Homer Cagud</h1>
+
+        <nav>
+            <button class="nav-btn" onclick="showSection('home')">Home</button>
+            <button class="nav-btn" onclick="showSection('hobbies')">Hobbies</button>
+            <button class="nav-btn" onclick="showSection('about')">About Me</button>
+            <button class="nav-btn" onclick="showSection('contact')">Contact Me</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section active">
+            <h2>Welcome!</h2>
+            <p>This is my portfolio website. Explore and learn more about me!</p>
+        </section>
+
+        <section id="hobbies" class="section">
+            <h2>My Hobbies</h2>
+            <ul>
+                <li>Playing Mobile Games</li>
+                <li>Cycling</li>
+                <li>Listening to Music</li>
+                <li>Exploring Technology</li>
+            </ul>
+        </section>
+
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am <strong>John Homer Cagud</strong>, Hello! I’m John Homer Cagud, born on October 17, 2006 in Kabankalan City District Hospital. I currently live in Purok 2, Tan-awan, Kabankalan City, Negros Occidental.
+I am a 1st-year Bachelor of Science in Information Technology (BSIT) student at Fellowship Baptist College. I’ve always been fascinated by technology—how websites, software, and digital systems work. This passion inspired me to pursue the IT field and continue exploring new skills in programming, web development, and problem-solving.
+
+            </p>
+        
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Contact Me</h2>
+
+            <form action="mailto:johnhomer@example.com" method="POST" enctype="text/plain" class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="send-btn">Send Message</button>
+            </form>
+
+            <p class="note">Your message will open in your email app.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
